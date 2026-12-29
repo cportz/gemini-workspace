@@ -1,0 +1,13 @@
+{
+  "name": "cportz-workspace",
+  "version": "1.0.0",
+  "description": "Manage your CPortz B2B customer and partner portals from Gemini CLI via OAuth 2.1 — inspect workspace health, customers, negotiated SKU pricing, catalogs, orders, freight tracking, COA/SDS doc requests, S3 proofs, and CRM sync.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "cportz-workspace": {
+      "url": "https://cportz.com/api/mcp",
+      "type": "http",
+      "timeout": 60000
+    }
+  }
+}
